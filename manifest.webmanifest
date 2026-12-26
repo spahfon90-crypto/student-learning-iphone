@@ -1,0 +1,32 @@
+{
+  "name": "برنامج تعليم الطلاب — الصف الثاني",
+  "short_name": "تعليم الصف الثاني",
+  "description": "لغتي ورياضيات الصف الثاني — إعداد: عوض شامي — صاحب الفكرة",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef6f3",
+  "theme_color": "#0d7a6a",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
